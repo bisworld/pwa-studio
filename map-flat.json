@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "corridor",
+        "name": "Прихожая-коридор",
+        "area_sq_m": 10.5,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.974, 45.035],
+            [38.97405, 45.035],
+            [38.97405, 45.03512],
+            [38.974, 45.03512],
+            [38.974, 45.035]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "kitchen",
+        "name": "Кухня",
+        "area_sq_m": 12.0,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.97405, 45.035],
+            [38.97412, 45.035],
+            [38.97412, 45.03506],
+            [38.97405, 45.03506],
+            [38.97405, 45.035]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "living_room",
+        "name": "Гостиная (Комната 1)",
+        "area_sq_m": 18.0,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.97405, 45.03506],
+            [38.97415, 45.03506],
+            [38.97415, 45.03512],
+            [38.97405, 45.03512],
+            [38.97405, 45.03506]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "bedroom",
+        "name": "Спальня (Комната 2)",
+        "area_sq_m": 14.0,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.9739, 45.035],
+            [38.974, 45.035],
+            [38.974, 45.03506],
+            [38.9739, 45.03506],
+            [38.9739, 45.035]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "kids_room",
+        "name": "Детская (Комната 3)",
+        "area_sq_m": 12.5,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.9739, 45.03506],
+            [38.974, 45.03506],
+            [38.974, 45.03512],
+            [38.9739, 45.03512],
+            [38.9739, 45.03506]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "bathroom",
+        "name": "Ванная комната",
+        "area_sq_m": 4.0,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.974, 45.03494],
+            [38.97403, 45.03494],
+            [38.97403, 45.035],
+            [38.974, 45.035],
+            [38.974, 45.03494]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "room_type": "toilet",
+        "name": "Туалет",
+        "area_sq_m": 2.0,
+        "floor": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [38.97403, 45.03494],
+            [38.97405, 45.03494],
+            [38.97405, 45.035],
+            [38.97403, 45.035],
+            [38.97403, 45.03494]
+          ]
+        ]
+      }
+    }
+  ]
+}
